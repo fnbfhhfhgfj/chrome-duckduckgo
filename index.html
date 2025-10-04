@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chrome-Like Browser</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="browser">
+    <div class="tabs">
+      <span class="tab active">New Tab</span>
+    </div>
+    <div class="address-bar">
+      <form method="GET" action="https://duckduckgo.com/">
+        <input type="text" name="q" placeholder="Search DuckDuckGo..." />
+        <button type="submit">Go</button>
+      </form>
+    </div>
+    <iframe src="https://duckduckgo.com" class="content-frame"></iframe>
+  </div>
+</body>
+</html>
